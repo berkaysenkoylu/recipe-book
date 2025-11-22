@@ -1,0 +1,14 @@
+@use '../../../.variables' as *;
+
+.PageTitle {
+    h2 {
+        @include h2TitleStyle;
+    }
+
+    h4 {
+        @include h4TitleStyle;
+    }
+
+    margin: 2rem 0;
+    font-family: monospace;
+}

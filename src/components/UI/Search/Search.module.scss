@@ -1,0 +1,54 @@
+@use '../../../.variables' as *;
+
+.Search {
+    width: 100%;
+    position: relative;
+
+    &__Input {
+        width: 100%;
+        height: 5rem;
+        padding-left: 5rem;
+        border: 2px rgba($color-grey-dark, 0.5) solid;
+        border-radius: 16px;
+        font-family: monospace;
+        font-weight: 700;
+        font-size: $small-header-font-size;
+        color: $color-gray-dark;
+        transition: all 0.2s ease-out;
+    }
+
+    &__Input:focus,
+    &__Input:focus-visible {
+        outline: none;
+        border: 2px $color-gray-dark solid;
+        box-shadow: 2px 4px 2px rgba($color-grey-dark, 0.7);
+        transform: translateY(-1px);
+    }
+
+    &__Icon {
+        position: absolute;
+        left: 1.5rem;
+        top: 1rem;
+        z-index: 10;
+    }
+
+    &__Input:focus ~ &__Icon,
+    &__Input:focus-visible ~ &__Icon {
+        transform: translateY(-1px);
+    }
+
+    label {
+        position: absolute;
+        font-family: monospace;
+        font-weight: 700;
+        font-size: $small-header-font-size;
+        color: $color-gray-dark;
+        left: 5rem;
+        z-index: -1;
+        transition: all 0.2s ease-in-out;
+    }
+
+    &__Input:not(:placeholder-shown) ~ label {
+        transform: translateY(6rem);
+    }
+}

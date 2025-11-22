@@ -1,0 +1,21 @@
+@use '../../../.variables' as *;
+
+.ToolbarWrapper {
+    color: rgba($color-grey-dark, 0.85);
+    background-color: $color-white;
+    font-family: monospace;
+    font-size: $medium-font-size;
+    border-bottom: 1px solid rgba($color-grey-dark, 0.2);
+    box-shadow: 1px 2px 3px rgba($color-grey-dark, 0.2);
+}
+
+.Toolbar {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 6.5rem;
+    font-weight: 700;
+    color: $color-misc-2;
+}
